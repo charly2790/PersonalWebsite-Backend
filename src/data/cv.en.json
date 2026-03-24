@@ -1,0 +1,82 @@
+{
+  "personalInfo": {
+    "name": "Carlos Barrionuevo",
+    "title": "Semi-Senior Fullstack Developer",
+    "phone": "1153134155",
+    "email": "carlosba90@gmail.com",
+    "location": "CABA, Argentina (Paternal)",
+    "languages": ["Spanish (Native)", "English Intermediate (B1)"],
+    "profile": "Computer Engineer with a solid technical background and professional commitment. Currently working as a Technical Lead and Fullstack Developer, having successfully carried out critical architecture migrations and implementations of modern cloud solutions in AWS environments. Strong ability for teamwork and complex problem solving, always prioritizing the development of scalable and maintainable software."
+  },
+  "workExperience": [
+    {
+      "company": "Ashinova",
+      "role": "Semi-Senior Fullstack Developer",
+      "period": "March 2023 – Present",
+      "description": "Key role within an agile development team, actively participating in both the definition and decision-making on the technology stack and the architecture of new features.",
+      "highlights": [
+        "Fundamental contribution to the complete backend migration of the application. Redefining architecture, replacing deprecated libraries, carrying out necessary refactoring, eliminating a large portion of technical debt, and achieving a more stable and scalable system.",
+        "Cloud Architecture: Implementation and management of AWS services (S3, Lambda, SQS, Route 53).",
+        "API Development: Design and consumption of APIs under REST and GraphQL standards."
+      ],
+      "stack": ["Javascript", "React", "Node.js (Express)", "Sequelize", "Mongoose", "PostgreSQL", "MongoDB", "Redis"]
+    },
+    {
+      "company": "Cegid 2",
+      "role": "Meta4 PeopleNet Technical Consultant",
+      "period": "March 2018 – March 2023",
+      "description": "Evolutionary maintenance of Meta4 PeopleNet payroll and HR software.",
+      "highlights": [
+        "Requirements analysis, effort estimation, and development in native language (LN4) and SQL Server.",
+        "Responsible for technical QA and deployment to production environments."
+      ],
+      "stack": ["LN4", "SQL Server"]
+    },
+    {
+      "company": "Istorming (Client: Prosegur)",
+      "role": "Meta4 Programmer Analyst",
+      "period": "February 2015 – March 2018",
+      "description": "Regional technical support (LATAM). Corrective and evolutionary maintenance of the application.",
+      "highlights": [
+        "Regional technical support for LATAM.",
+        "Corrective and evolutionary maintenance of the Meta4 application."
+      ],
+      "stack": ["LN4", "SQL Server"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Computer Engineer",
+      "institution": "Universidad de Morón",
+      "period": "2010 – 2021",
+      "thesis": "Emotion recognition through facial expressions using logistic regression."
+    }
+  ],
+  "courses": [
+    { "name": "Design Patterns (TS)", "institution": "DevTalles", "year": 2025 },
+    { "name": "TanStack Query", "institution": "DevTalles", "year": 2025 },
+    { "name": "Git & Github", "institution": "DevTalles", "year": 2024 },
+    { "name": "Fullstack Python", "institution": "Codo a Codo", "year": 2022 },
+    { "name": "Python", "institution": "Coderhouse", "year": 2022 },
+    { "name": "Residential Electrical Installation", "institution": "Instituto Boston", "year": 2025 }
+  ],
+  "technicalSkills": {
+    "frontend": ["React", "JavaScript", "HTML", "CSS", "Bootstrap", "VUE", "Material UI 5"],
+    "backend": ["Node.js (Express)", "Docker", "NestJS", "Python (Django/Flask)", "PHP"],
+    "cloudDevops": ["AWS (S3, Lambda, SQS, Route 53)", "Git/GitHub"],
+    "databases": ["PostgreSQL", "MongoDB", "Redis", "SQL Server", "Oracle", "MySQL", "SQLite"]
+  },
+  "featuredProjects": [
+    {
+      "name": "RT Manager",
+      "description": "Running Teams management application.",
+      "url": "https://rtmanager.site/",
+      "achievements": [
+        "Production application that successfully managed over 500 training sessions during 2025.",
+        "Multi-role support (coach and student).",
+        "Training workflow: session creation, workouts, weekly and monthly performance visualization."
+      ],
+      "stack": ["React (Material UI 5)", "Node/Express", "Sequelize", "PostgreSQL", "Redis"]
+    }
+  ]
+}

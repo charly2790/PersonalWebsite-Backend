@@ -1,0 +1,82 @@
+{
+  "personalInfo": {
+    "name": "Carlos Barrionuevo",
+    "title": "Desarrollador Fullstack SSr",
+    "phone": "1153134155",
+    "email": "carlosba90@gmail.com",
+    "location": "CABA, Argentina (Paternal)",
+    "languages": ["Español (Nativo)", "Inglés Intermedio (B1)"],
+    "profile": "Ingeniero en Informática con sólida formación técnica y compromiso profesional. Actualmente me desempeño como Referente Técnico y Desarrollador Fullstack, habiendo llevado adelante de forma exitosa migraciones de arquitectura críticas e implementaciones de soluciones modernas en la nube bajo entornos AWS. Poseo gran capacidad para el trabajo en equipo y la resolución de problemas complejos, priorizando siempre el desarrollo de software escalable y mantenible."
+  },
+  "workExperience": [
+    {
+      "company": "Ashinova",
+      "role": "Desarrollador Fullstack SSr",
+      "period": "Marzo 2023 – Actualidad",
+      "description": "Rol clave dentro de un equipo de desarrollo ágil, participando activamente tanto en la definición como en la toma de decisiones sobre el stack tecnológico y la arquitectura de nuevas funcionalidades.",
+      "highlights": [
+        "Aporte fundamental en la migración completa del backend de la aplicación. Redefiniendo arquitectura, reemplazando bibliotecas deprecadas, llevando adelante refactorizaciones necesarias eliminando gran parte de la deuda técnica y logrando un sistema más estable y escalable.",
+        "Arquitectura Cloud: Implementación y gestión de servicios en AWS (S3, Lambda, SQS, Route 53).",
+        "Desarrollo API: Diseño y consumo de APIs bajo estándares REST y GraphQL."
+      ],
+      "stack": ["Javascript", "React", "Node.js (Express)", "Sequelize", "Mongoose", "PostgreSQL", "MongoDB", "Redis"]
+    },
+    {
+      "company": "Cegid 2",
+      "role": "Consultor Técnico Meta4 PeopleNet",
+      "period": "Marzo 2018 – Marzo 2023",
+      "description": "Mantenimiento evolutivo de software de nómina y RRHH Meta4 PeopleNet.",
+      "highlights": [
+        "Análisis de requerimientos, estimación de esfuerzo y desarrollo en lenguaje nativo (LN4) y SQL Server.",
+        "Responsable de QA técnico e implementación en ambientes productivos."
+      ],
+      "stack": ["LN4", "SQL Server"]
+    },
+    {
+      "company": "Istorming (Cliente Prosegur)",
+      "role": "Analista Programador Meta4",
+      "period": "Febrero 2015 – Marzo 2018",
+      "description": "Soporte técnico regional (LATAM). Mantenimiento correctivo y evolutivo de la aplicación.",
+      "highlights": [
+        "Soporte técnico regional para LATAM.",
+        "Mantenimiento correctivo y evolutivo de la aplicación Meta4."
+      ],
+      "stack": ["LN4", "SQL Server"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Ingeniero en Informática",
+      "institution": "Universidad de Morón",
+      "period": "2010 – 2021",
+      "thesis": "Reconocimiento de emociones mediante expresiones faciales a través de regresión logística."
+    }
+  ],
+  "courses": [
+    { "name": "Patrones de Diseño (TS)", "institution": "DevTalles", "year": 2025 },
+    { "name": "TanStack Query", "institution": "DevTalles", "year": 2025 },
+    { "name": "Git & Github", "institution": "DevTalles", "year": 2024 },
+    { "name": "Fullstack Python", "institution": "Codo a Codo", "year": 2022 },
+    { "name": "Python", "institution": "Coderhouse", "year": 2022 },
+    { "name": "Electricidad domiciliaria", "institution": "Instituto Boston", "year": 2025 }
+  ],
+  "technicalSkills": {
+    "frontend": ["React", "JavaScript", "HTML", "CSS", "Bootstrap", "VUE", "Material UI 5"],
+    "backend": ["Node.js (Express)", "Docker", "NestJS", "Python (Django/Flask)", "PHP"],
+    "cloudDevops": ["AWS (S3, Lambda, SQS, Route 53)", "Git/GitHub"],
+    "databases": ["PostgreSQL", "MongoDB", "Redis", "SQL Server", "Oracle", "MySQL", "SQLite"]
+  },
+  "featuredProjects": [
+    {
+      "name": "RT Manager",
+      "description": "Aplicación de gestión de Running Teams (equipos de running).",
+      "url": "https://rtmanager.site/",
+      "achievements": [
+        "Aplicación productiva que gestionó con éxito más de 500 sesiones de entrenamiento durante 2025.",
+        "Multi-roles (entrenador y alumno).",
+        "Workflow de entrenamientos: carga de sesiones, entrenamientos, visualización de performance semanal y mensual."
+      ],
+      "stack": ["React (Material UI 5)", "Node/Express", "Sequelize", "PostgreSQL", "Redis"]
+    }
+  ]
+}
